@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BHAI — Mental Wellness Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-gradient"></div>
+
+  <header class="container">
+    <nav class="nav">
+      <div class="logo">BHAI</div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a class="btn small" href="tel:+917011817973">Call</a>
+      </div>
+    </nav>
+
+    <div class="hero glass">
+      <h1><span class="accent">Balance</span> • Heal • Accept • Improve</h1>
+      <p>Professional support for everyday mental wellness—sessions, guidance, and tools to reduce stress and build resilience.</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn">View services</a>
+        <a href="#contact" class="btn secondary">Contact us</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Services -->
+    <section id="services" class="section">
+      <h2 class="section-title">Our services</h2>
+      <div class="cards">
+        <article class="card glass">
+          <h3>1‑on‑1 Support</h3>
+          <p>Private sessions for stress, anxiety, focus, or motivation, guided by trained professionals.</p>
+          <a class="btn small" href="#contact">Book inquiry</a>
+        </article>
+        <article class="card glass">
+          <h3>Guided Breathing</h3>
+          <p>Live breathing and grounding routines tailored for quick resets during busy days.</p>
+          <a class="btn small" href="#contact">Ask about sessions</a>
+        </article>
+        <article class="card glass">
+          <h3>Peer Circles</h3>
+          <p>Small‑group conversations for support, accountability, and building healthy habits.</p>
+          <a class="btn small" href="#contact">Join waitlist</a>
+        </article>
+        <article class="card glass">
+          <h3>Study & Focus</h3>
+          <p>Pomodoro‑based focus blocks with check‑ins, reflection, and mindfulness prompts.</p>
+          <a class="btn small" href="#contact">Get details</a>
+        </article>
+        <article class="card glass">
+          <h3>Workshops</h3>
+          <p>On‑campus sessions on stress management, habit‑building, and mindful productivity.</p>
+          <a class="btn small" href="#contact">Request</a>
+        </article>
+        <article class="card glass">
+          <h3>Resources</h3>
+          <p>Simple templates, checklists, and exercises to practice daily mental fitness.</p>
+          <a class="btn small" href="#contact">Access</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="section">
+      <h2 class="section-title">Our team</h2>
+
+      <!-- Featured professional -->
+      <article class="team-card glass">
+        <div class="team-photo badge-wrap">
+          <!-- Save the attached image as seenai.jpg in this folder -->
+          <img src="seenai.jpg" alt="Counselling Psychologist — Seenai ma’am" />
+          <span class="badge-exp">20+ yrs</span>
+        </div>
+        <div class="team-info">
+          <h3>Seenai ma’am</h3>
+          <p class="role">Counselling Psychologist</p>
+          <p class="cred">MSc, MPhil Counselling Psychology</p>
+          <p class="bio">20+ years of counselling experience with students and young adults, offering evidence‑based support and practical tools.</p>
+          <div class="team-cta">
+            <a class="btn small" href="tel:+919188423208">Call: 9188423208</a>
+            <a class="btn small secondary" href="#contact">Message</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card glass">
+          <h3>Member Two</h3>
+          <p>Role — short bio line about focus area.</p>
+        </article>
+        <article class="card glass">
+          <h3>Member Three</h3>
+          <p>Role — short bio line about focus area.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section glass">
+      <h2>Contact us</h2>
+      <p class="muted">Reach out and the team will respond within 24 hours.</p>
+
+      <div class="contact-grid">
+        <div class="contact-block">
+          <p><strong>Phone:</strong> <a href="tel:+917011817973">+91‑70118‑17973</a></p>
+          <p><strong>Email:</strong> <span id="email"></span></p>
+          <p><strong>Instagram:</strong> <a target="_blank" rel="noopener" href="https://instagram.com/bhai.obstinates">@bhai.obstinates</a></p>
+          <p><strong>Address:</strong> Knowledge Park 2, Greater Noida</p>
+        </div>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! We will reply within 24 hours.'); this.reset();">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Breathing (smooth, restored) -->
+    <section id="breathing" class="section glass center">
+      <h2>Breathing exercise</h2>
+      <p class="muted">4‑4‑4‑4 box‑breathing — Inhale • Hold • Exhale • Hold.</p>
+
+      <div class="breath-wrap">
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div id="circle" class="circle"></div>
+      </div>
+
+      <p id="cue" class="cue">Ready?</p>
+      <div class="controls">
+        <button id="start" class="btn">Start</button>
+        <button id="stop" class="btn secondary">Stop</button>
+      </div>
+
+      <div class="progress">
+        <span id="phase">—</span>
+        <span id="timer">0s</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer glass">
+    <p><strong>Phone:</strong> <a href="tel:+917011817973">+91‑70118‑17973</a> • <strong>Email:</strong> <span id="email-foot"></span> • <strong>Instagram:</strong> <a target="_blank" rel="noopener" href="https://instagram.com/bhai.obstinates">@bhai.obstinates</a></p>
+    <p><strong>Address:</strong> Knowledge Park 2, Greater Noida</p>
+    <p>© BHAI — Mental Wellness</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
